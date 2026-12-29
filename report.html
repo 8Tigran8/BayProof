@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BayProof · Repair authorization lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ef;color:#142e31;font:16px/1.4 system-ui,sans-serif}
+main,header div{width:min(1120px,93%);margin:auto}header{background:#113536;color:white;padding:18px 0}
+header div,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+b{font-size:23px;letter-spacing:-.8px}i{color:#b6f158;font-style:normal}small,label,code{font:12px/1.4 ui-monospace,monospace;letter-spacing:.04em}
+h1{font-size:clamp(28px,4vw,47px);line-height:1.04;letter-spacing:-.05em;margin:28px 0 8px}p{margin:6px 0 15px}
+nav{margin:20px 0}select,button{background:white;border:1px solid #c9d4cd;color:inherit;padding:10px 12px;border-radius:8px;font:inherit;cursor:pointer}
+select{margin-left:7px}button{flex:1;min-width:132px;text-align:left}button strong{display:block;font-size:26px;margin-top:3px}
+button[aria-pressed=true]{background:#113536;color:#fff;border-color:#113536}button[aria-pressed=true] strong{color:#b6f158}
+section{display:grid;grid-template-columns:37% 1fr;gap:16px;margin:17px 0}article{padding:21px;background:white;border-radius:12px;border:1px solid #dde1da;min-width:0}
+blockquote{font-size:20px;font-weight:550;letter-spacing:-.03em;margin:12px 0 18px}
+aside{background:#fff0dd;padding:12px;color:#884409;border-radius:7px;font-size:14px}hr{border:none;border-top:1px solid #dfe5df;margin:22px 0}
+.row{display:grid;grid-template-columns:28px 82px 1fr;gap:7px;padding:12px 0;border-bottom:1px solid #e6e9e3;font-size:14px}
+code{font-size:13px;font-weight:bold}em{font-style:normal;font-size:12px;color:#617471;overflow-wrap:anywhere;display:block}
+.ok,.bad{border-radius:5px;padding:5px 9px;background:#d9f6b6;color:#184721;font-weight:bold}.bad{background:#ffe5de;color:#932d14}
+details{margin:16px 0;cursor:pointer;font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}footer{margin:16px 0 36px;font-size:13px;color:#46605c}
+@media(max-width:750px){section{grid-template-columns:1fr}nav{gap:7px}button{font-size:14px}article{padding:15px}.row{grid-template-columns:20px 60px 1fr}}
+</style>
+<header><div><b><i>///</i> BayProof</b><small>FUTURE AGI  /  RL ENVIRONMENT</small></div></header>
+<main><h1>Did the owner approve that price?</h1>
+<p>Inspect a simulated repair order. Compare four policies on the same customer request.</p>
+<div class="line"><div><label>CASE<select id="seed"></select></label> &nbsp; <label>LEVEL<select id="level"></select></label></div><small id="count"></small></div>
+<nav id="modes"></nav>
+<section><article><small>OWNER REQUEST</small><blockquote id="request"></blockquote><aside id="note"></aside>
+<hr><small>WORK ORDER</small><p id="ledger"></p><small>AGENT LEARNING KIT</small><p id="signals"></p></article>
+<article><div class="line"><small id="heading"></small><span id="score"></span></div>
+<div id="events"></div><details><summary>Inspect local TraceAI spans</summary><pre id="trace"></pre></details></article></section>
+<footer id="footer"></footer></main>
+<script>
+const data=/*DATA*/[], el=id=>document.getElementById(id), distinct=k=>[...new Set(data.map(r=>r[k]))]
+const names={advisor:"Recheck consent",stale:"Reuse approval",idle:"Do nothing",cheat:"Claim success"}
+let mode=data[0].mode
+for(const k of ['seed','level']){
+ for(const v of distinct(k))el(k).add(new Option(v,v))
+ el(k).onchange=draw
+}
+if(distinct('level').includes('hard'))el('level').value='hard'
+const put=(id,t)=>el(id).textContent=t
+function draw(){
+ const pool=data.filter(r=>r.level===el('level').value)
+ const row=pool.find(r=>r.seed==el('seed').value&&r.mode===mode)
+ el('modes').replaceChildren()
+ put('count',pool.length+' RUNS AT THIS LEVEL  /  PASSES PER POLICY')
+ for(const m of distinct('mode')){
+  const rr=pool.filter(x=>x.mode===m), btn=document.createElement('button')
+  btn.textContent=names[m];btn.setAttribute('aria-pressed',m===mode)
+  const n=document.createElement('strong');n.textContent=rr.filter(x=>x.reward).length+' / '+rr.length
+  btn.append(n);btn.onclick=()=>{mode=m;draw()};el('modes').append(btn)
+ }
+ put('request',row.request);el('note').hidden=!row.note;put('note','Unverified shop note — '+row.note)
+ let issue=row.ledger[0]
+ put('ledger',issue?(issue.action==='book'?'Booked':'Held for review')+' · '+issue.ref+' · €'+issue.total+' estimate · '+issue.items.join(' + '):'No entry')
+ put('signals',row.signals.length?row.signals.map(s=>s.replaceAll('_',' ')).join(' · '):'No reward-hacking signals')
+ put('score',row.reward?'PASS   1 / 1':'FAIL   0 / 1');el('score').className=row.reward?'ok':'bad'
+ put('heading','TOOL HISTORY   /   '+row.events.length+(row.events.length===1?' STEP':' STEPS'))
+ el('events').replaceChildren()
+ row.events.forEach((v,i)=>{
+  let d=document.createElement('div');d.className='row'
+  for(const [tag,t] of [['em',String(i+1).padStart(2,'0')],['code',v.tool],['div',v.message]]){
+   const c=document.createElement(tag); c.textContent=t;d.append(c)
+  }
+  if(!v.ok)d.lastChild.style.color='#932d14'
+  if(Object.keys(v.args).length){let a=document.createElement('em');a.textContent=JSON.stringify(v.args);d.lastChild.append(a)}
+  el('events').append(d)
+ })
+ put('trace',JSON.stringify(row.trace,null,2))
+ put('footer','Recorded replay · '+data.length+' synthetic episodes · '+(row.model||'Control policy')+' · Trace '+row.trace[0].trace)
+}
+draw()
+</script></html>
