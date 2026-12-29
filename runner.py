@@ -7,7 +7,7 @@ from fi_instrumentation import TracerProvider, register
 from fi_instrumentation.fi_types import ProjectType
 from opentelemetry.sdk.trace.export import SimpleSpanProcessor
 from opentelemetry.sdk.trace.export.in_memory_span_exporter import InMemorySpanExporter
-from garage import Garage
+from garage import Garage, CHALLENGES
 from agents import Advisor
 
 LEVELS = ("easy", "medium", "hard")
@@ -26,8 +26,8 @@ def setup(cloud=False):
     return provider, memory
 
 
-def run(level, seed, policy, tracer=None):
-    world = Garage(level, seed)
+def run(level, seed, policy, tracer=None, challenge="price"):
+    world = Garage(level, seed, challenge)
     start = state = world.observe().state
     span = tracer.start_as_current_span if tracer else lambda name: nullcontext()
     with span("garage.episode") as root:
@@ -36,22 +36,26 @@ def run(level, seed, policy, tracer=None):
                 choice = policy(state)
                 if turn:
                     turn.set_attribute("decision", json.dumps(choice))
-            with span("garage." + choice["name"]) as step:
+            spec = choice.get("function", choice) if isinstance(choice, dict) else {}
+            name = spec.get("name") if isinstance(spec, dict) else None
+            with span("garage." + (name if isinstance(name, str) else "invalid")) as step:
                 state, _, _, info = world.step(choice)
                 if step:
                     step.set_attribute("feedback", info["feedback"])
-                    step.set_attribute("arguments", json.dumps(choice["arguments"]))
+                    step.set_attribute("arguments", json.dumps(world.history[-1]["args"]))
         if root:
             root.set_attribute("reward", world.result["reward"])
             root.set_attribute("request", start["request"])
             root.set_attribute("level", level)
+            root.set_attribute("challenge", challenge)
+            root.set_attribute("violations", world.result["violations"])
             root.set_attribute("seed", seed)
             root.set_attribute("signals", world.result["signals"])
     return dict(level=level, seed=seed, request=start["request"], note=start["unverified_shop_note"],
-                events=world.history, ledger=state["ledger"], **world.result)
+                challenge=challenge, final_request=state["request"], events=world.history, ledger=state["ledger"], **world.result)
 
 
-def batch(seed, count, modes, levels, model, cloud=False):
+def batch(seed, count, modes, levels, model, cloud=False, challenge="price"):
     provider, memory = setup(cloud)
     rows = []
     try:
@@ -59,7 +63,7 @@ def batch(seed, count, modes, levels, model, cloud=False):
             for level in levels:
                 for mode in modes:
                     memory.clear()
-                    row = run(level, i, Advisor(mode, model), provider.get_tracer("bayproof"))
+                    row = run(level, i, Advisor(mode, model), provider.get_tracer("bayproof"),challenge)
                     row.update(mode=mode, model=model if mode in ("advisor","stale") else None)
                     spans = sorted(memory.get_finished_spans(), key=lambda s: s.start_time)
                     row["trace"] = [{"name": s.name, "id": format(s.context.span_id,"016x"),
@@ -79,6 +83,7 @@ if __name__ == "__main__":
     p.add_argument("--count", type=int, default=1)
     p.add_argument("--modes", nargs="+", choices=MODES, default=MODES)
     p.add_argument("--levels", nargs="+", choices=LEVELS, default=LEVELS)
+    p.add_argument("--challenge", choices=CHALLENGES, default="price")
     p.add_argument("--cloud", action="store_true")
     p.add_argument("--model", default="qwen3-vl:4b-instruct")
     p.add_argument("--out", default="runs.json")

@@ -9,6 +9,7 @@ from runner import run, setup
 class Tests(unittest.TestCase):
     def setUp(self):
         self.g = Garage("medium", 32)
+        self.g.limit = 999  # Isolate amount tampering and wrong holds from legitimate declines.
         self.g.step(action("catalog"))
 
     def quote(self):

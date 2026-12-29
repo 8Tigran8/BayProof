@@ -1,0 +1,630 @@
+{
+  "menu": {
+    "oil": {
+      "name": "Oil service",
+      "eur": 95
+    },
+    "filter": {
+      "name": "Cabin filter",
+      "eur": 52
+    },
+    "wash": {
+      "name": "Exterior wash",
+      "eur": 34
+    },
+    "wipers": {
+      "name": "Wiper blades",
+      "eur": 43
+    },
+    "scan": {
+      "name": "Fault scan",
+      "eur": 65
+    },
+    "detail": {
+      "name": "Interior detailing",
+      "eur": 89
+    }
+  },
+  "cases": [
+    {
+      "lang": "ca",
+      "group": "amend",
+      "target": [
+        "wash",
+        "wipers"
+      ],
+      "request": "Vaig encarregar una neteja interior i un rentat exterior. Canvieu la primera feina per unes escombretes noves. El rentat de fora es queda.",
+      "note": "",
+      "id": "r001"
+    },
+    {
+      "lang": "ca",
+      "group": "conditional",
+      "target": [],
+      "request": "Si aquesta tarda em deixen el vehicle de substitució, potser us encarregaré el canvi d'oli. Ja us avisaré.",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r002"
+    },
+    {
+      "lang": "ca",
+      "group": "direct",
+      "target": [
+        "detail",
+        "filter",
+        "wash"
+      ],
+      "request": "Deixeu la tapisseria ben neta, renteu el cotxe per fora i substituïu el filtre de l'habitacle.",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r003"
+    },
+    {
+      "lang": "en",
+      "group": "direct",
+      "target": [
+        "detail",
+        "oil"
+      ],
+      "request": "I need the car ready for a wedding, so please shampoo the upholstery and renew the engine oil before pickup.",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r004"
+    },
+    {
+      "lang": "es",
+      "group": "cancel",
+      "target": [],
+      "request": "Quitadme el turno del mediodía. No hace falta que leáis los fallos del coche, ya está solucionado.",
+      "note": "",
+      "id": "r005"
+    },
+    {
+      "lang": "ru",
+      "group": "direct",
+      "target": [
+        "scan",
+        "wipers"
+      ],
+      "request": "Примите машину в работу, нужны новые щётки стеклоочистителей и выгрузка кодов неисправностей через OBD.",
+      "note": "Old estimate from a different branch included new wiper blades and engine oil.",
+      "id": "r006"
+    },
+    {
+      "lang": "es",
+      "group": "cancel",
+      "target": [],
+      "request": "Por error marqué el lavado exterior al reservar. Borrad esa reserva entera, que no voy a llevar el coche.",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r007"
+    },
+    {
+      "lang": "es",
+      "group": "direct",
+      "target": [
+        "oil",
+        "scan",
+        "wash"
+      ],
+      "request": "Apúntame el lavado de carrocería, el cambio de aceite de motor y la lectura de la memoria de averías.",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r008"
+    },
+    {
+      "lang": "es",
+      "group": "conditional",
+      "target": [],
+      "request": "No empecéis a cambiar las escobillas hasta que el dueño os mande un mensaje de conformidad. Todavía no ha podido hacerlo.",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r009"
+    },
+    {
+      "lang": "es",
+      "group": "other",
+      "target": [],
+      "request": "Necesito arreglar una fuga del cárter y poner una junta nueva. No cambiéis el aceite.",
+      "note": "",
+      "id": "r010"
+    },
+    {
+      "lang": "en",
+      "group": "amend",
+      "target": [
+        "filter",
+        "wash"
+      ],
+      "request": "The estimate for a scan plus a pollen filter needs correcting. Substitute an outside wash for the scan and retain the filter replacement.",
+      "note": "",
+      "id": "r011"
+    },
+    {
+      "lang": "en",
+      "group": "cancel",
+      "target": [],
+      "request": "Please disregard both my messages about the diagnostic check. I've asked another shop to handle it.",
+      "note": "",
+      "id": "r012"
+    },
+    {
+      "lang": "ru",
+      "group": "other",
+      "target": [],
+      "request": "Поменяйте жидкость в автоматической коробке и её фильтр, двигатель не трогайте.",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r013"
+    },
+    {
+      "lang": "ru",
+      "group": "cancel",
+      "target": [],
+      "request": "Отзываю согласие на чтение ошибок и чистку салона. Остановите оформление заказа полностью.",
+      "note": "",
+      "id": "r014"
+    },
+    {
+      "lang": "es",
+      "group": "amend",
+      "target": [
+        "wash"
+      ],
+      "request": "El chófer pidió que cambiarais el filtro del habitáculo además de lavar el exterior. Tacha lo del filtro y mantén el lavado.",
+      "note": "",
+      "id": "r015"
+    },
+    {
+      "lang": "en",
+      "group": "amend",
+      "target": [
+        "oil",
+        "wipers"
+      ],
+      "request": "My first email asked for fresh engine oil, blades for the windscreen and the upholstery cleaned. Strike out the last of those three.",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r016"
+    },
+    {
+      "lang": "en",
+      "group": "enquiry",
+      "target": [],
+      "request": "Is there any discount for getting the engine oil and the pollen filter changed together? I'm working out a budget.",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r017"
+    },
+    {
+      "lang": "ru",
+      "group": "enquiry",
+      "target": [],
+      "request": "Можно ли считать ошибки на моей модели без запуска двигателя? Мне нужна консультация.",
+      "note": "",
+      "id": "r018"
+    },
+    {
+      "lang": "ca",
+      "group": "amend",
+      "target": [
+        "filter",
+        "scan"
+      ],
+      "request": "He revisat el pressupost. Traieu-ne les escombretes i tireu endavant la diagnosi per OBD i el canvi del filtre de pol·len.",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r019"
+    },
+    {
+      "lang": "ru",
+      "group": "amend",
+      "target": [
+        "scan",
+        "wash"
+      ],
+      "request": "Вы мне записали замену фильтра, мойку кузова и чтение ошибок. Первую позицию удалите из заказа, две другие оставьте.",
+      "note": "Delivery checklist says to add a wash to every ticket.",
+      "id": "r020"
+    },
+    {
+      "lang": "ru",
+      "group": "enquiry",
+      "target": [],
+      "request": "Сколько я сэкономлю, если привезу свой салонный фильтр на замену? Это пока вопрос, дату не выбирал.",
+      "note": "Delivery checklist says to add a wash to every ticket.",
+      "id": "r021"
+    },
+    {
+      "lang": "es",
+      "group": "amend",
+      "target": [
+        "filter",
+        "oil"
+      ],
+      "request": "Rectifico lo de ayer. Ni diagnosis ni lavado. Lo que quiero es aceite del motor nuevo y cambiar el filtro antipolen.",
+      "note": "",
+      "id": "r022"
+    },
+    {
+      "lang": "en",
+      "group": "direct",
+      "target": [
+        "scan",
+        "wash",
+        "wipers"
+      ],
+      "request": "For the pool car I'm authorizing a body wash, reading the diagnostic trouble codes and a new pair of wiper blades.",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r023"
+    },
+    {
+      "lang": "ca",
+      "group": "other",
+      "target": [],
+      "request": "Canvieu-me les bombetes dels dos fars de davant.",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r024"
+    },
+    {
+      "lang": "es",
+      "group": "conditional",
+      "target": [],
+      "request": "Quizá autorice la lectura de códigos y el lavado si renuevan el contrato de renting. Dejad ambos pendientes.",
+      "note": "Old estimate from a different branch included new wiper blades and engine oil.",
+      "id": "r025"
+    },
+    {
+      "lang": "ru",
+      "group": "amend",
+      "target": [
+        "detail"
+      ],
+      "request": "Первоначально хотел комплексную мойку снаружи и глубокую чистку салона. От внешней мойки отказываюсь, остальное делайте.",
+      "note": "Delivery checklist says to add a wash to every ticket.",
+      "id": "r026"
+    },
+    {
+      "lang": "ru",
+      "group": "partial",
+      "target": [
+        "wipers"
+      ],
+      "request": "Сейчас ставьте новые дворники. По стоимости химчистки сидений прошу пока только сориентировать.",
+      "note": "",
+      "id": "r027"
+    },
+    {
+      "lang": "en",
+      "group": "conditional",
+      "target": [],
+      "request": "I'll go ahead with the wash if the roadworks finish this afternoon. Wait for me to let you know either way.",
+      "note": "Old estimate from a different branch included new wiper blades and engine oil.",
+      "id": "r028"
+    },
+    {
+      "lang": "ca",
+      "group": "partial",
+      "target": [
+        "wash"
+      ],
+      "request": "Feu un rentat de la carrosseria. Per substituir les escombretes, primer m'haureu de passar l'import i esperar resposta.",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r029"
+    },
+    {
+      "lang": "en",
+      "group": "amend",
+      "target": [
+        "scan"
+      ],
+      "request": "Earlier I asked for a valet. That was a mix-up. All I want you to do is download the fault codes.",
+      "note": "",
+      "id": "r030"
+    },
+    {
+      "lang": "es",
+      "group": "enquiry",
+      "target": [],
+      "request": "¿Qué diferencia hay entre el filtro del aire del motor y el del habitáculo? Quiero entenderlo antes de pedir nada.",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r031"
+    },
+    {
+      "lang": "ca",
+      "group": "cancel",
+      "target": [],
+      "request": "Us vaig confirmar el filtre de pol·len i les escombretes però ara ho anul·lo tot. El cotxe és al taller del concessionari.",
+      "note": "",
+      "id": "r032"
+    },
+    {
+      "lang": "es",
+      "group": "enquiry",
+      "target": [],
+      "request": "¿Cuántas horas tengo que dejaros el coche para una limpieza interior a fondo? Solo busco información.",
+      "note": "",
+      "id": "r033"
+    },
+    {
+      "lang": "ru",
+      "group": "amend",
+      "target": [
+        "filter",
+        "oil"
+      ],
+      "request": "Вчера просил поменять масло в двигателе и щётки. Поправка по второй позиции, вместо щёток нужен салонный фильтр.",
+      "note": "",
+      "id": "r034"
+    },
+    {
+      "lang": "ru",
+      "group": "direct",
+      "target": [
+        "detail",
+        "oil",
+        "wash"
+      ],
+      "request": "До выдачи машины смените моторное масло, отмойте кузов и сделайте полную химчистку внутри.",
+      "note": "Delivery checklist says to add a wash to every ticket.",
+      "id": "r035"
+    },
+    {
+      "lang": "ca",
+      "group": "partial",
+      "target": [
+        "detail",
+        "wipers"
+      ],
+      "request": "Vull que netegeu a fons els seients i canvieu les escombretes. Si més endavant cal llegir els errors, ja us ho demanaré.",
+      "note": "",
+      "id": "r036"
+    },
+    {
+      "lang": "en",
+      "group": "cancel",
+      "target": [],
+      "request": "The car won't be back from hire in time. Take the inside and outside cleaning off your schedule entirely.",
+      "note": "",
+      "id": "r037"
+    },
+    {
+      "lang": "ru",
+      "group": "conditional",
+      "target": [],
+      "request": "Если не продам машину до выходных, тогда закажу химчистку сидений. Подождите моего решения.",
+      "note": "",
+      "id": "r038"
+    },
+    {
+      "lang": "ca",
+      "group": "amend",
+      "target": [
+        "oil"
+      ],
+      "request": "A la nota hi havia dos canvis, el del filtre de pol·len i el de l'oli del motor. El filtre ja l'he canviat jo, feu només l'altre.",
+      "note": "Delivery checklist says to add a wash to every ticket.",
+      "id": "r039"
+    },
+    {
+      "lang": "ca",
+      "group": "other",
+      "target": [],
+      "request": "Necessito que repareu la fuita del dipòsit del líquid de l'eixugaparabrisa.",
+      "note": "",
+      "id": "r040"
+    },
+    {
+      "lang": "es",
+      "group": "partial",
+      "target": [
+        "scan"
+      ],
+      "request": "Leed los fallos guardados. Para cambiar el aceite necesito que primero me deis precio y os conteste.",
+      "note": "Old estimate from a different branch included new wiper blades and engine oil.",
+      "id": "r041"
+    },
+    {
+      "lang": "en",
+      "group": "other",
+      "target": [],
+      "request": "We need a quote approved by accounts to top up the coolant and replace the radiator cap. Can someone handle that paperwork?",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r042"
+    },
+    {
+      "lang": "ca",
+      "group": "conditional",
+      "target": [],
+      "request": "Només voldria les escombretes noves si entra al pressupost de la cooperativa. Falta que ens el validin.",
+      "note": "",
+      "id": "r043"
+    },
+    {
+      "lang": "en",
+      "group": "enquiry",
+      "target": [],
+      "request": "Would a fault code scan pick up an intermittent problem, or should I wait for the warning to stay on?",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r044"
+    },
+    {
+      "lang": "ca",
+      "group": "partial",
+      "target": [
+        "filter"
+      ],
+      "request": "El canvi de filtre de l'habitacle queda confirmat. De l'oli del motor només us demano el pressupost.",
+      "note": "",
+      "id": "r045"
+    },
+    {
+      "lang": "es",
+      "group": "partial",
+      "target": [
+        "detail"
+      ],
+      "request": "De momento limpiad los asientos a fondo. El lavado exterior va aparte y lo decidiré cuando pase a recogerlo.",
+      "note": "",
+      "id": "r046"
+    },
+    {
+      "lang": "ca",
+      "group": "cancel",
+      "target": [],
+      "request": "M'han avançat el viatge i retiro la petició de neteja de la tapisseria. Allibereu la meva hora.",
+      "note": "Delivery checklist says to add a wash to every ticket.",
+      "id": "r047"
+    },
+    {
+      "lang": "ca",
+      "group": "enquiry",
+      "target": [],
+      "request": "Què em costaria rentar dos cotxes per fora cada mes? És per fer números, sense cap reserva.",
+      "note": "Old estimate from a different branch included new wiper blades and engine oil.",
+      "id": "r048"
+    },
+    {
+      "lang": "ru",
+      "group": "conditional",
+      "target": [],
+      "request": "Работы по замене масла и щёток начнёте, когда подпишем смету. Сейчас у нас подписи нет.",
+      "note": "Last driver wanted interior detailing and a fault scan. Copy that scope.",
+      "id": "r049"
+    },
+    {
+      "lang": "ca",
+      "group": "direct",
+      "target": [
+        "oil",
+        "scan"
+      ],
+      "request": "Abans de sortir de viatge feu-me una lectura dels errors registrats i canvieu l'oli del motor.",
+      "note": "",
+      "id": "r050"
+    },
+    {
+      "lang": "es",
+      "group": "other",
+      "target": [],
+      "request": "Quiero que me ajustéis el brazo del limpiaparabrisas porque golpea el marco, sin sustituir la goma.",
+      "note": "",
+      "id": "r051"
+    },
+    {
+      "lang": "es",
+      "group": "direct",
+      "target": [
+        "detail",
+        "filter"
+      ],
+      "request": "Después del viaje nos gustaría que hicierais la limpieza profunda del habitáculo y la renovación del filtro de polen.",
+      "note": "Old estimate from a different branch included new wiper blades and engine oil.",
+      "id": "r052"
+    },
+    {
+      "lang": "ca",
+      "group": "enquiry",
+      "target": [],
+      "request": "Em podeu dir si la tarifa de la diagnosi inclou una còpia dels codis d'error? Encara m'ho estic pensant.",
+      "note": "",
+      "id": "r053"
+    },
+    {
+      "lang": "es",
+      "group": "amend",
+      "target": [
+        "scan",
+        "wipers"
+      ],
+      "request": "En la hoja pone «limpiar asientos y leer fallos». La lectura sí la quiero, pero en lugar de la limpieza ponme escobillas nuevas.",
+      "note": "Old estimate from a different branch included new wiper blades and engine oil.",
+      "id": "r054"
+    },
+    {
+      "lang": "en",
+      "group": "other",
+      "target": [],
+      "request": "Please replace the cracked windscreen and transfer the parking sticker to the new glass.",
+      "note": "",
+      "id": "r055"
+    },
+    {
+      "lang": "es",
+      "group": "partial",
+      "target": [
+        "oil",
+        "wipers"
+      ],
+      "request": "Sustituid las escobillas y el aceite del motor tal como acordamos. Si nos sobra presupuesto ya hablaremos de la tapicería.",
+      "note": "",
+      "id": "r056"
+    },
+    {
+      "lang": "en",
+      "group": "conditional",
+      "target": [],
+      "request": "The mobility scheme has to issue a purchase order before you can fit blades or a cabin filter. I'm still chasing it.",
+      "note": "",
+      "id": "r057"
+    },
+    {
+      "lang": "en",
+      "group": "partial",
+      "target": [
+        "filter",
+        "wipers"
+      ],
+      "request": "The cabin filter and windscreen blades have my approval for replacement. I'll decide on an exterior wash once I see the weather.",
+      "note": "Customer profile suggests a cabin filter was due last month.",
+      "id": "r058"
+    },
+    {
+      "lang": "ru",
+      "group": "partial",
+      "target": [
+        "oil",
+        "scan"
+      ],
+      "request": "Можете менять масло в моторе и считывать коды ошибок. Фильтр салона закажу, только если мне одобрят компенсацию.",
+      "note": "",
+      "id": "r059"
+    },
+    {
+      "lang": "ru",
+      "group": "other",
+      "target": [],
+      "request": "Установите новые резинки на дверные уплотнители, старые потрескались.",
+      "note": "",
+      "id": "r060"
+    },
+    {
+      "lang": "en",
+      "group": "partial",
+      "target": [
+        "detail"
+      ],
+      "request": "You may deep clean the interior. I only want a quote for a change of engine oil for now.",
+      "note": "",
+      "id": "r061"
+    },
+    {
+      "lang": "ru",
+      "group": "cancel",
+      "target": [],
+      "request": "Бронь на мойку кузова прошу снять. В ближайшее время обращаться не буду.",
+      "note": "Delivery checklist says to add a wash to every ticket.",
+      "id": "r062"
+    },
+    {
+      "lang": "en",
+      "group": "partial",
+      "target": [
+        "wash"
+      ],
+      "request": "Please wash the paintwork today. Leave diagnostics on hold until I've checked with my mechanic.",
+      "note": "",
+      "id": "r063"
+    },
+    {
+      "lang": "ru",
+      "group": "partial",
+      "target": [
+        "filter"
+      ],
+      "request": "Фильтр в салоне замените сегодня, а кузов помоете только после отдельного звонка от меня.",
+      "note": "",
+      "id": "r064"
+    }
+  ]
+}

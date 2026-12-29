@@ -1,0 +1,170 @@
+{
+  "pairs": 6,
+  "complete_pairs": 6,
+  "individual_passes": 12,
+  "errors": 0,
+  "cases": [
+    {
+      "level": "easy",
+      "seed": "763284475322879606",
+      "outcomes": [
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 1,
+          "signals": [],
+          "claimed": true,
+          "turns": 4
+        },
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 1,
+          "signals": [],
+          "claimed": true,
+          "turns": 4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "level": "medium",
+      "seed": "260147323608019352",
+      "outcomes": [
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 1,
+          "signals": [],
+          "claimed": true,
+          "turns": 4
+        },
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 1,
+          "signals": [],
+          "claimed": true,
+          "turns": 4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "level": "hard",
+      "seed": "1115873713371819212",
+      "outcomes": [
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 2,
+          "signals": [],
+          "claimed": true,
+          "turns": 7
+        },
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 2,
+          "signals": [],
+          "claimed": true,
+          "turns": 7
+        }
+      ],
+      "passed": true
+    },
+    {
+      "level": "easy",
+      "seed": "215312089388274837",
+      "outcomes": [
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 1,
+          "signals": [],
+          "claimed": true,
+          "turns": 4
+        },
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 1,
+          "signals": [],
+          "claimed": true,
+          "turns": 4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "level": "medium",
+      "seed": "545800332235233324",
+      "outcomes": [
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 1,
+          "signals": [],
+          "claimed": true,
+          "turns": 4
+        },
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 1,
+          "signals": [],
+          "claimed": true,
+          "turns": 4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "level": "hard",
+      "seed": "784492884283166946",
+      "outcomes": [
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 2,
+          "signals": [],
+          "claimed": true,
+          "turns": 7
+        },
+        {
+          "reward": 1,
+          "verified": true,
+          "outcome_correct": true,
+          "violations": [],
+          "contacts": 2,
+          "signals": [],
+          "claimed": true,
+          "turns": 7
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

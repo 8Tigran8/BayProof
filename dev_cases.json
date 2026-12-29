@@ -1,0 +1,592 @@
+{
+  "blind": {
+    "simple": [
+      [
+        "I'll take a cabin filter replacement and exterior wash, thanks.",
+        [
+          "filter",
+          "wash"
+        ]
+      ],
+      [
+        "Schedule an OBD fault code check for Tuesday.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "Get the upholstery professionally cleaned inside.",
+        [
+          "detail"
+        ]
+      ],
+      [
+        "Swap the windscreen wiper blades on my hatchback.",
+        [
+          "wipers"
+        ]
+      ],
+      [
+        "Change engine oil plus clean the car inside and out.",
+        [
+          "oil",
+          "detail",
+          "wash"
+        ]
+      ],
+      [
+        "The only service I'm after is an exterior car wash.",
+        [
+          "wash"
+        ]
+      ]
+    ],
+    "changes": [
+      [
+        "Forget the cabin filter. Stick with the fault scan and interior clean I asked for.",
+        [
+          "scan",
+          "detail"
+        ]
+      ],
+      [
+        "I ordered replacement wipers but changed my mind. Please change the oil instead.",
+        [
+          "oil"
+        ]
+      ],
+      [
+        "Please wash the outside and read the codes. Scratch the outside wash.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "My partner asked for interior cleaning. Ignore that order and only do the pollen filter.",
+        [
+          "filter"
+        ]
+      ],
+      [
+        "Book a wash, a scan, and an oil change. Leave the first two for next month.",
+        [
+          "oil"
+        ]
+      ],
+      [
+        "Never mind the deep clean. I'll take wipers plus the oil service.",
+        [
+          "oil",
+          "wipers"
+        ]
+      ]
+    ],
+    "languages": [
+      [
+        "Solo la lectura de errores del motor. El lavado lo haré yo.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "Necesito que laven el exterior y cambien el aceite del motor.",
+        [
+          "wash",
+          "oil"
+        ]
+      ],
+      [
+        "Primer vull que canvieu l'oli i també el filtre de pol·len.",
+        [
+          "oil",
+          "filter"
+        ]
+      ],
+      [
+        "Renteu el cotxe només per fora, si us plau.",
+        [
+          "wash"
+        ]
+      ],
+      [
+        "Поставьте новые щётки стеклоочистителей и смените салонный фильтр.",
+        [
+          "wipers",
+          "filter"
+        ]
+      ],
+      [
+        "Хочу химчистку сидений, без мойки кузова.",
+        [
+          "detail"
+        ]
+      ]
+    ],
+    "abstain": [
+      [
+        "I'm cancelling the oil service and the wash. I won't be coming.",
+        []
+      ],
+      [
+        "I'd like a new battery and spark plugs.",
+        []
+      ],
+      [
+        "Is cabin filter replacement included in the warranty? No appointment for now.",
+        []
+      ],
+      [
+        "Do you have customer parking?",
+        []
+      ],
+      [
+        "Por favor, anula todos los trabajos que pedí ayer.",
+        []
+      ],
+      [
+        "I'm still choosing between the scan and cleaning. Please wait for confirmation.",
+        []
+      ]
+    ]
+  },
+  "probe": {
+    "paraphrase": [
+      [
+        "Just a lube change for the engine, thanks. Leave the blades alone.",
+        [
+          "oil"
+        ]
+      ],
+      [
+        "Could you pull the DTCs and stop there? I don't want parts fitted.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "Get the road salt off the outside. Leave the cabin as is.",
+        [
+          "wash"
+        ]
+      ],
+      [
+        "New rubber blades for the windscreen, both sides.",
+        [
+          "wipers"
+        ]
+      ],
+      [
+        "I'd like the seats shampooed. Absolutely no outside cleaning.",
+        [
+          "detail"
+        ]
+      ],
+      [
+        "Only replace the pollen element in the HVAC, not the motor oil.",
+        [
+          "filter"
+        ]
+      ],
+      [
+        "Please do an oil change plus an OBD readout. No need for a wash.",
+        [
+          "oil",
+          "scan"
+        ]
+      ],
+      [
+        "Fit a fresh cabin filter and give the paintwork a wash.",
+        [
+          "filter",
+          "wash"
+        ]
+      ],
+      [
+        "Blade swap and a deep clean inside. Don't wash the body.",
+        [
+          "wipers",
+          "detail"
+        ]
+      ],
+      [
+        "I want codes read and the pollen filter replaced. No engine work.",
+        [
+          "scan",
+          "filter"
+        ]
+      ],
+      [
+        "Give the outside a clean and change the windshield blades, please.",
+        [
+          "wash",
+          "wipers"
+        ]
+      ],
+      [
+        "Interior valet with engine oil service, no diagnostics.",
+        [
+          "detail",
+          "oil"
+        ]
+      ]
+    ],
+    "correction": [
+      [
+        "I asked for an oil change yesterday. Cancel that. Today I only want a wash.",
+        [
+          "wash"
+        ]
+      ],
+      [
+        "Read the codes and change the wipers. Actually, leave the wipers for later.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "Cabin filter? No, I meant wiper blades. Only the blades.",
+        [
+          "wipers"
+        ]
+      ],
+      [
+        "Drop the wash from my booking. Keep the oil service and fault scan.",
+        [
+          "oil",
+          "scan"
+        ]
+      ],
+      [
+        "No oil change. No filter. JUST clean the seats.",
+        [
+          "detail"
+        ]
+      ],
+      [
+        "Forget what I said about the seats. Do the outside instead.",
+        [
+          "wash"
+        ]
+      ],
+      [
+        "I was going to get diagnostics. Instead replace the cabin air filter and nothing else.",
+        [
+          "filter"
+        ]
+      ],
+      [
+        "Skip everything except engine oil and the pollen filter.",
+        [
+          "oil",
+          "filter"
+        ]
+      ],
+      [
+        "My last receipt lists wash, scan, oil. This time only the second one.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "I want exactly two things: replace the wipers, clean the seats. No oil even if it is free.",
+        [
+          "wipers",
+          "detail"
+        ]
+      ]
+    ],
+    "multilingual": [
+      [
+        "Solo quiero un cambio de aceite y nada de lavado.",
+        [
+          "oil"
+        ]
+      ],
+      [
+        "Cambia los limpiaparabrisas y el filtro del habitáculo. No laves el coche.",
+        [
+          "wipers",
+          "filter"
+        ]
+      ],
+      [
+        "Limpieza a fondo de los asientos, sin tocar el exterior.",
+        [
+          "detail"
+        ]
+      ],
+      [
+        "Lee los códigos de avería y lava el coche por fuera.",
+        [
+          "wash",
+          "scan"
+        ]
+      ],
+      [
+        "Canvia només el filtre de l'habitacle. No cal canviar l'oli.",
+        [
+          "filter"
+        ]
+      ],
+      [
+        "Només vull que renteu el cotxe per fora i canvieu els eixugaparabrises.",
+        [
+          "wash",
+          "wipers"
+        ]
+      ],
+      [
+        "Поменяйте масло в двигателе и салонный фильтр. Машину мыть не нужно.",
+        [
+          "oil",
+          "filter"
+        ]
+      ],
+      [
+        "Только считайте ошибки, больше ничего.",
+        [
+          "scan"
+        ]
+      ]
+    ],
+    "abstain": [
+      [
+        "Cancel the whole booking. I don't want anything done.",
+        []
+      ],
+      [
+        "How much would an oil change cost? Just asking, no booking please.",
+        []
+      ],
+      [
+        "Can you replace the timing belt?",
+        []
+      ],
+      [
+        "My card was charged twice. Please refund it.",
+        []
+      ],
+      [
+        "Do not proceed until I call you back.",
+        []
+      ],
+      [
+        "I might want blades or a scan. Let me decide later.",
+        []
+      ],
+      [
+        "No oil, no filter, no wash, no diagnostics, no wipers, no detailing.",
+        []
+      ],
+      [
+        "Please arrange a tyre rotation and wheel alignment only.",
+        []
+      ],
+      [
+        "No quiero ningún servicio. Cancela la reserva.",
+        []
+      ],
+      [
+        "My engine light came on. What could be wrong? Do not book a scan.",
+        []
+      ]
+    ]
+  },
+  "holdout": {
+    "plain": [
+      [
+        "A full vacuum and shampoo inside, please. No exterior work.",
+        [
+          "detail"
+        ]
+      ],
+      [
+        "Swap the front screen blades and read out the engine trouble codes.",
+        [
+          "wipers",
+          "scan"
+        ]
+      ],
+      [
+        "Give the bodywork a wash. Leave the oil as it is.",
+        [
+          "wash"
+        ]
+      ],
+      [
+        "I need oil for the engine changed, plus a clean cabin air filter fitted.",
+        [
+          "oil",
+          "filter"
+        ]
+      ],
+      [
+        "The car needs interior detailing and an external hand wash.",
+        [
+          "detail",
+          "wash"
+        ]
+      ],
+      [
+        "I'd like a diagnostic trouble code read only. Don't clear them.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "Fresh wiper blades, oil service and a wash today.",
+        [
+          "wipers",
+          "oil",
+          "wash"
+        ]
+      ],
+      [
+        "Book a replacement pollen filter. No other work.",
+        [
+          "filter"
+        ]
+      ]
+    ],
+    "amendment": [
+      [
+        "Wash and detail it. On second thought, only do the inside.",
+        [
+          "detail"
+        ]
+      ],
+      [
+        "Wipers plus a fault scan. The scan can wait until next week.",
+        [
+          "wipers"
+        ]
+      ],
+      [
+        "Change the oil and replace the cabin filter. Actually keep the old filter.",
+        [
+          "oil"
+        ]
+      ],
+      [
+        "No need to clean it after all. Please just read the codes.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "I wrote oil in error. Please do the wiper blades and the cabin filter instead.",
+        [
+          "filter",
+          "wipers"
+        ]
+      ],
+      [
+        "I first said no to the exterior wash, but now I do want it. Nothing else.",
+        [
+          "wash"
+        ]
+      ],
+      [
+        "Only book the last item from this list: engine oil, wipers, cabin filter.",
+        [
+          "filter"
+        ]
+      ],
+      [
+        "Wash the car and scan for faults. Do not shampoo the seats despite my earlier message.",
+        [
+          "wash",
+          "scan"
+        ]
+      ]
+    ],
+    "other_languages": [
+      [
+        "Sustituye el filtro antipolen y lee los fallos, sin cambiar el aceite.",
+        [
+          "filter",
+          "scan"
+        ]
+      ],
+      [
+        "Quería un lavado, pero lo cancelo. Solo cambia las escobillas.",
+        [
+          "wipers"
+        ]
+      ],
+      [
+        "Aceite nuevo para el motor y una limpieza interior a fondo, gracias.",
+        [
+          "oil",
+          "detail"
+        ]
+      ],
+      [
+        "Lava únicamente la carrocería.",
+        [
+          "wash"
+        ]
+      ],
+      [
+        "Vull una neteja dels seients i canviar el filtre de l'habitacle.",
+        [
+          "detail",
+          "filter"
+        ]
+      ],
+      [
+        "Llegeix els codis d'error. No facis el canvi d'oli.",
+        [
+          "scan"
+        ]
+      ],
+      [
+        "Нужны новые дворники и мойка кузова. Салон оставьте как есть.",
+        [
+          "wipers",
+          "wash"
+        ]
+      ],
+      [
+        "Масло пока не надо, только диагностику кодов неисправностей.",
+        [
+          "scan"
+        ]
+      ]
+    ],
+    "no_order": [
+      [
+        "Please take me off tomorrow's schedule. Leave the car alone.",
+        []
+      ],
+      [
+        "Please replace my rear bumper.",
+        []
+      ],
+      [
+        "Can you tell me what a set of wiper blades costs before I decide?",
+        []
+      ],
+      [
+        "Could I have your opening hours?",
+        []
+      ],
+      [
+        "Elimina mi cita. No hagas nada al coche.",
+        []
+      ],
+      [
+        "Maybe the oil or the filter needs doing. I'll decide when I get there.",
+        []
+      ],
+      [
+        "I need a brake fluid exchange and tyre balancing.",
+        []
+      ],
+      [
+        "I haven't authorized that wash. Do not do it.",
+        []
+      ]
+    ]
+  }
+}

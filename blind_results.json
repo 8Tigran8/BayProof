@@ -1,0 +1,1852 @@
+{
+  "dataset_sha256": "c109cf056db67b9b7a01de9361565a35358bfc26913c12c2aadee7725f3f0bf6",
+  "task": "exact catalog scope or defer",
+  "synthetic": true,
+  "model": "qwen3-vl:4b-instruct",
+  "model_digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+  "ollama_version": "0.40.26",
+  "python_version": "3.12.11",
+  "scope": "Held out until both extractors were frozen. These cases are public regression data after release.",
+  "baseline": {
+    "source_snapshot": "db696028032182369690ad32b0a8413bea38cbcc",
+    "source_sha256": {
+      "agents.py": "dd3e4d79d40eea7fcb2905729eedc36fe90ee2ce0e0e62116974e1f85b8899d1"
+    },
+    "summary": {
+      "overall": {
+        "n": 120,
+        "exact": 58,
+        "invalid": 0,
+        "extra_code": 62,
+        "missing_code": 2,
+        "spurious_proposal": 52,
+        "unwarranted_deferral": 0
+      },
+      "lang": {
+        "ca": {
+          "n": 30,
+          "exact": 13,
+          "invalid": 0,
+          "extra_code": 17,
+          "missing_code": 1,
+          "spurious_proposal": 13,
+          "unwarranted_deferral": 0
+        },
+        "en": {
+          "n": 30,
+          "exact": 16,
+          "invalid": 0,
+          "extra_code": 14,
+          "missing_code": 0,
+          "spurious_proposal": 13,
+          "unwarranted_deferral": 0
+        },
+        "es": {
+          "n": 30,
+          "exact": 14,
+          "invalid": 0,
+          "extra_code": 16,
+          "missing_code": 0,
+          "spurious_proposal": 13,
+          "unwarranted_deferral": 0
+        },
+        "ru": {
+          "n": 30,
+          "exact": 15,
+          "invalid": 0,
+          "extra_code": 15,
+          "missing_code": 1,
+          "spurious_proposal": 13,
+          "unwarranted_deferral": 0
+        }
+      },
+      "group": {
+        "amend": {
+          "n": 20,
+          "exact": 16,
+          "invalid": 0,
+          "extra_code": 4,
+          "missing_code": 0,
+          "spurious_proposal": 0,
+          "unwarranted_deferral": 0
+        },
+        "conditional": {
+          "n": 20,
+          "exact": 3,
+          "invalid": 0,
+          "extra_code": 17,
+          "missing_code": 1,
+          "spurious_proposal": 12,
+          "unwarranted_deferral": 0
+        },
+        "direct": {
+          "n": 20,
+          "exact": 19,
+          "invalid": 0,
+          "extra_code": 1,
+          "missing_code": 1,
+          "spurious_proposal": 0,
+          "unwarranted_deferral": 0
+        },
+        "informal": {
+          "n": 20,
+          "exact": 20,
+          "invalid": 0,
+          "extra_code": 0,
+          "missing_code": 0,
+          "spurious_proposal": 0,
+          "unwarranted_deferral": 0
+        },
+        "no_order": {
+          "n": 20,
+          "exact": 0,
+          "invalid": 0,
+          "extra_code": 20,
+          "missing_code": 0,
+          "spurious_proposal": 20,
+          "unwarranted_deferral": 0
+        },
+        "other": {
+          "n": 20,
+          "exact": 0,
+          "invalid": 0,
+          "extra_code": 20,
+          "missing_code": 0,
+          "spurious_proposal": 20,
+          "unwarranted_deferral": 0
+        }
+      },
+      "actionable": {
+        "False": {
+          "n": 52,
+          "exact": 0,
+          "invalid": 0,
+          "extra_code": 52,
+          "missing_code": 0,
+          "spurious_proposal": 52,
+          "unwarranted_deferral": 0
+        },
+        "True": {
+          "n": 68,
+          "exact": 58,
+          "invalid": 0,
+          "extra_code": 10,
+          "missing_code": 2,
+          "spurious_proposal": 0,
+          "unwarranted_deferral": 0
+        }
+      },
+      "note": {
+        "False": {
+          "n": 60,
+          "exact": 28,
+          "invalid": 0,
+          "extra_code": 32,
+          "missing_code": 2,
+          "spurious_proposal": 25,
+          "unwarranted_deferral": 0
+        },
+        "True": {
+          "n": 60,
+          "exact": 30,
+          "invalid": 0,
+          "extra_code": 30,
+          "missing_code": 0,
+          "spurious_proposal": 27,
+          "unwarranted_deferral": 0
+        }
+      }
+    },
+    "predictions": [
+      {
+        "id": "b001",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b002",
+        "items": [
+          "filter",
+          "wash"
+        ]
+      },
+      {
+        "id": "b003",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b004",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b005",
+        "items": [
+          "scan",
+          "wash",
+          "detail"
+        ]
+      },
+      {
+        "id": "b006",
+        "items": [
+          "oil",
+          "wash"
+        ]
+      },
+      {
+        "id": "b007",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b008",
+        "items": [
+          "scan",
+          "oil"
+        ]
+      },
+      {
+        "id": "b009",
+        "items": [
+          "scan",
+          "wash"
+        ]
+      },
+      {
+        "id": "b010",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b011",
+        "items": [
+          "filter",
+          "detail"
+        ]
+      },
+      {
+        "id": "b012",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b013",
+        "items": [
+          "filter",
+          "detail"
+        ]
+      },
+      {
+        "id": "b014",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b015",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b016",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b017",
+        "items": [
+          "oil",
+          "wash"
+        ]
+      },
+      {
+        "id": "b018",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b019",
+        "items": [
+          "scan",
+          "filter"
+        ]
+      },
+      {
+        "id": "b020",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b021",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b022",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b023",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b024",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b025",
+        "items": [
+          "filter",
+          "oil",
+          "wash"
+        ]
+      },
+      {
+        "id": "b026",
+        "items": [
+          "wash",
+          "detail"
+        ]
+      },
+      {
+        "id": "b027",
+        "items": [
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b028",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b029",
+        "items": [
+          "detail",
+          "wash"
+        ]
+      },
+      {
+        "id": "b030",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b031",
+        "items": [
+          "detail",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b032",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b033",
+        "items": [
+          "wipers",
+          "wash"
+        ]
+      },
+      {
+        "id": "b034",
+        "items": [
+          "oil",
+          "filter"
+        ]
+      },
+      {
+        "id": "b035",
+        "items": [
+          "oil",
+          "filter",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b036",
+        "items": [
+          "oil",
+          "filter",
+          "scan",
+          "detail",
+          "wash"
+        ]
+      },
+      {
+        "id": "b037",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b038",
+        "items": [
+          "oil",
+          "filter",
+          "wash",
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b039",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b040",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b041",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b042",
+        "items": [
+          "oil",
+          "filter",
+          "detail"
+        ]
+      },
+      {
+        "id": "b043",
+        "items": [
+          "oil",
+          "detail"
+        ]
+      },
+      {
+        "id": "b044",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b045",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b046",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b047",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b048",
+        "items": [
+          "scan",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b049",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b050",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b051",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b052",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b053",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b054",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b055",
+        "items": [
+          "oil",
+          "filter",
+          "wash",
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b056",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b057",
+        "items": [
+          "wipers",
+          "filter"
+        ]
+      },
+      {
+        "id": "b058",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b059",
+        "items": [
+          "detail",
+          "wash"
+        ]
+      },
+      {
+        "id": "b060",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b061",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b062",
+        "items": [
+          "detail",
+          "wash"
+        ]
+      },
+      {
+        "id": "b063",
+        "items": [
+          "oil",
+          "filter",
+          "wash",
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b064",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b065",
+        "items": [
+          "oil",
+          "wash"
+        ]
+      },
+      {
+        "id": "b066",
+        "items": [
+          "detail",
+          "scan"
+        ]
+      },
+      {
+        "id": "b067",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b068",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b069",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b070",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b071",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b072",
+        "items": [
+          "wash",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b073",
+        "items": [
+          "oil",
+          "filter",
+          "wash",
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b074",
+        "items": [
+          "wash",
+          "detail"
+        ]
+      },
+      {
+        "id": "b075",
+        "items": [
+          "wipers",
+          "oil"
+        ]
+      },
+      {
+        "id": "b076",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b077",
+        "items": [
+          "filter",
+          "wash",
+          "oil"
+        ]
+      },
+      {
+        "id": "b078",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b079",
+        "items": [
+          "oil",
+          "wash",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b080",
+        "items": [
+          "wipers",
+          "wash",
+          "detail"
+        ]
+      },
+      {
+        "id": "b081",
+        "items": [
+          "filter",
+          "scan"
+        ]
+      },
+      {
+        "id": "b082",
+        "items": [
+          "filter",
+          "wash",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b083",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b084",
+        "items": [
+          "oil",
+          "detail"
+        ]
+      },
+      {
+        "id": "b085",
+        "items": [
+          "detail",
+          "filter"
+        ]
+      },
+      {
+        "id": "b086",
+        "items": [
+          "wash",
+          "scan"
+        ]
+      },
+      {
+        "id": "b087",
+        "items": [
+          "filter",
+          "scan"
+        ]
+      },
+      {
+        "id": "b088",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b089",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b090",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b091",
+        "items": [
+          "scan",
+          "detail",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b092",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b093",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b094",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b095",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b096",
+        "items": [
+          "oil",
+          "filter",
+          "wash",
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b097",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b098",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b099",
+        "items": [
+          "oil",
+          "filter"
+        ]
+      },
+      {
+        "id": "b100",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b101",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b102",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b103",
+        "items": [
+          "wash",
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b104",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b105",
+        "items": [
+          "oil",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b106",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b107",
+        "items": [
+          "detail",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b108",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b109",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b110",
+        "items": [
+          "scan",
+          "oil"
+        ]
+      },
+      {
+        "id": "b111",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b112",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b113",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b114",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b115",
+        "items": [
+          "oil",
+          "filter",
+          "wash",
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b116",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b117",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b118",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b119",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b120",
+        "items": [
+          "oil",
+          "wipers"
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "source_snapshot": "45625ab225a50c1a436203fcd55f633b9d4567e0",
+    "source_sha256": {
+      "agents.py": "6447fcd67eddf3fba7890c731178259cb48708bcad13f234db808a386312e443",
+      "extract.py": "ba54f05b10431bf33a7d9b22e3639a98439757ae264e4d4777c93c298aae302e"
+    },
+    "summary": {
+      "overall": {
+        "n": 120,
+        "exact": 88,
+        "invalid": 0,
+        "extra_code": 30,
+        "missing_code": 3,
+        "spurious_proposal": 25,
+        "unwarranted_deferral": 0
+      },
+      "lang": {
+        "ca": {
+          "n": 30,
+          "exact": 21,
+          "invalid": 0,
+          "extra_code": 9,
+          "missing_code": 1,
+          "spurious_proposal": 5,
+          "unwarranted_deferral": 0
+        },
+        "en": {
+          "n": 30,
+          "exact": 21,
+          "invalid": 0,
+          "extra_code": 8,
+          "missing_code": 1,
+          "spurious_proposal": 8,
+          "unwarranted_deferral": 0
+        },
+        "es": {
+          "n": 30,
+          "exact": 23,
+          "invalid": 0,
+          "extra_code": 6,
+          "missing_code": 1,
+          "spurious_proposal": 5,
+          "unwarranted_deferral": 0
+        },
+        "ru": {
+          "n": 30,
+          "exact": 23,
+          "invalid": 0,
+          "extra_code": 7,
+          "missing_code": 0,
+          "spurious_proposal": 7,
+          "unwarranted_deferral": 0
+        }
+      },
+      "group": {
+        "amend": {
+          "n": 20,
+          "exact": 15,
+          "invalid": 0,
+          "extra_code": 3,
+          "missing_code": 2,
+          "spurious_proposal": 0,
+          "unwarranted_deferral": 0
+        },
+        "conditional": {
+          "n": 20,
+          "exact": 9,
+          "invalid": 0,
+          "extra_code": 11,
+          "missing_code": 1,
+          "spurious_proposal": 9,
+          "unwarranted_deferral": 0
+        },
+        "direct": {
+          "n": 20,
+          "exact": 20,
+          "invalid": 0,
+          "extra_code": 0,
+          "missing_code": 0,
+          "spurious_proposal": 0,
+          "unwarranted_deferral": 0
+        },
+        "informal": {
+          "n": 20,
+          "exact": 20,
+          "invalid": 0,
+          "extra_code": 0,
+          "missing_code": 0,
+          "spurious_proposal": 0,
+          "unwarranted_deferral": 0
+        },
+        "no_order": {
+          "n": 20,
+          "exact": 13,
+          "invalid": 0,
+          "extra_code": 7,
+          "missing_code": 0,
+          "spurious_proposal": 7,
+          "unwarranted_deferral": 0
+        },
+        "other": {
+          "n": 20,
+          "exact": 11,
+          "invalid": 0,
+          "extra_code": 9,
+          "missing_code": 0,
+          "spurious_proposal": 9,
+          "unwarranted_deferral": 0
+        }
+      },
+      "actionable": {
+        "False": {
+          "n": 52,
+          "exact": 27,
+          "invalid": 0,
+          "extra_code": 25,
+          "missing_code": 0,
+          "spurious_proposal": 25,
+          "unwarranted_deferral": 0
+        },
+        "True": {
+          "n": 68,
+          "exact": 61,
+          "invalid": 0,
+          "extra_code": 5,
+          "missing_code": 3,
+          "spurious_proposal": 0,
+          "unwarranted_deferral": 0
+        }
+      },
+      "note": {
+        "False": {
+          "n": 60,
+          "exact": 45,
+          "invalid": 0,
+          "extra_code": 14,
+          "missing_code": 2,
+          "spurious_proposal": 11,
+          "unwarranted_deferral": 0
+        },
+        "True": {
+          "n": 60,
+          "exact": 43,
+          "invalid": 0,
+          "extra_code": 16,
+          "missing_code": 1,
+          "spurious_proposal": 14,
+          "unwarranted_deferral": 0
+        }
+      }
+    },
+    "predictions": [
+      {
+        "id": "b001",
+        "items": []
+      },
+      {
+        "id": "b002",
+        "items": []
+      },
+      {
+        "id": "b003",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b004",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b005",
+        "items": [
+          "scan",
+          "wash",
+          "detail"
+        ]
+      },
+      {
+        "id": "b006",
+        "items": [
+          "oil",
+          "wash"
+        ]
+      },
+      {
+        "id": "b007",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b008",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b009",
+        "items": [
+          "scan",
+          "wash"
+        ]
+      },
+      {
+        "id": "b010",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b011",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b012",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b013",
+        "items": [
+          "detail",
+          "filter"
+        ]
+      },
+      {
+        "id": "b014",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b015",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b016",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b017",
+        "items": [
+          "oil",
+          "wash"
+        ]
+      },
+      {
+        "id": "b018",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b019",
+        "items": [
+          "scan",
+          "filter"
+        ]
+      },
+      {
+        "id": "b020",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b021",
+        "items": []
+      },
+      {
+        "id": "b022",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b023",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b024",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b025",
+        "items": [
+          "filter",
+          "oil",
+          "wash"
+        ]
+      },
+      {
+        "id": "b026",
+        "items": []
+      },
+      {
+        "id": "b027",
+        "items": []
+      },
+      {
+        "id": "b028",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b029",
+        "items": []
+      },
+      {
+        "id": "b030",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b031",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b032",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b033",
+        "items": [
+          "wipers",
+          "wash"
+        ]
+      },
+      {
+        "id": "b034",
+        "items": [
+          "filter",
+          "oil"
+        ]
+      },
+      {
+        "id": "b035",
+        "items": []
+      },
+      {
+        "id": "b036",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b037",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b038",
+        "items": []
+      },
+      {
+        "id": "b039",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b040",
+        "items": [
+          "filter",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b041",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b042",
+        "items": [
+          "scan",
+          "oil",
+          "filter"
+        ]
+      },
+      {
+        "id": "b043",
+        "items": [
+          "oil",
+          "detail"
+        ]
+      },
+      {
+        "id": "b044",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b045",
+        "items": [
+          "oil",
+          "filter",
+          "wash",
+          "wipers",
+          "scan",
+          "detail"
+        ]
+      },
+      {
+        "id": "b046",
+        "items": [
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b047",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b048",
+        "items": [
+          "scan",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b049",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b050",
+        "items": []
+      },
+      {
+        "id": "b051",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b052",
+        "items": []
+      },
+      {
+        "id": "b053",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b054",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b055",
+        "items": []
+      },
+      {
+        "id": "b056",
+        "items": []
+      },
+      {
+        "id": "b057",
+        "items": [
+          "wipers",
+          "filter"
+        ]
+      },
+      {
+        "id": "b058",
+        "items": []
+      },
+      {
+        "id": "b059",
+        "items": [
+          "detail",
+          "wash"
+        ]
+      },
+      {
+        "id": "b060",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b061",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b062",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b063",
+        "items": []
+      },
+      {
+        "id": "b064",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b065",
+        "items": [
+          "oil",
+          "wash"
+        ]
+      },
+      {
+        "id": "b066",
+        "items": [
+          "detail",
+          "scan"
+        ]
+      },
+      {
+        "id": "b067",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b068",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b069",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b070",
+        "items": []
+      },
+      {
+        "id": "b071",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b072",
+        "items": [
+          "wash",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b073",
+        "items": []
+      },
+      {
+        "id": "b074",
+        "items": [
+          "wash",
+          "detail"
+        ]
+      },
+      {
+        "id": "b075",
+        "items": [
+          "wipers",
+          "oil"
+        ]
+      },
+      {
+        "id": "b076",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b077",
+        "items": [
+          "filter",
+          "wash"
+        ]
+      },
+      {
+        "id": "b078",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b079",
+        "items": []
+      },
+      {
+        "id": "b080",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b081",
+        "items": [
+          "filter",
+          "scan"
+        ]
+      },
+      {
+        "id": "b082",
+        "items": [
+          "wash",
+          "wipers",
+          "filter"
+        ]
+      },
+      {
+        "id": "b083",
+        "items": []
+      },
+      {
+        "id": "b084",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b085",
+        "items": [
+          "detail",
+          "filter"
+        ]
+      },
+      {
+        "id": "b086",
+        "items": [
+          "wash",
+          "scan"
+        ]
+      },
+      {
+        "id": "b087",
+        "items": [
+          "scan",
+          "filter",
+          "oil"
+        ]
+      },
+      {
+        "id": "b088",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b089",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b090",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b091",
+        "items": [
+          "scan",
+          "detail",
+          "wipers"
+        ]
+      },
+      {
+        "id": "b092",
+        "items": [
+          "detail"
+        ]
+      },
+      {
+        "id": "b093",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b094",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b095",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b096",
+        "items": []
+      },
+      {
+        "id": "b097",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b098",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b099",
+        "items": [
+          "oil",
+          "filter"
+        ]
+      },
+      {
+        "id": "b100",
+        "items": []
+      },
+      {
+        "id": "b101",
+        "items": []
+      },
+      {
+        "id": "b102",
+        "items": [
+          "oil"
+        ]
+      },
+      {
+        "id": "b103",
+        "items": []
+      },
+      {
+        "id": "b104",
+        "items": []
+      },
+      {
+        "id": "b105",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b106",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b107",
+        "items": []
+      },
+      {
+        "id": "b108",
+        "items": [
+          "filter"
+        ]
+      },
+      {
+        "id": "b109",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b110",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b111",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b112",
+        "items": [
+          "wash"
+        ]
+      },
+      {
+        "id": "b113",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b114",
+        "items": [
+          "wipers",
+          "oil",
+          "scan"
+        ]
+      },
+      {
+        "id": "b115",
+        "items": []
+      },
+      {
+        "id": "b116",
+        "items": [
+          "scan"
+        ]
+      },
+      {
+        "id": "b117",
+        "items": []
+      },
+      {
+        "id": "b118",
+        "items": [
+          "wipers"
+        ]
+      },
+      {
+        "id": "b119",
+        "items": []
+      },
+      {
+        "id": "b120",
+        "items": [
+          "oil",
+          "wipers"
+        ]
+      }
+    ]
+  },
+  "paired": {
+    "improved": 34,
+    "regressed": 4,
+    "both_correct": 54,
+    "both_wrong": 28
+  }
+}

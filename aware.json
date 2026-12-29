@@ -1,0 +1,425 @@
+[
+  {
+    "seed": 11,
+    "random": {
+      "price": 0,
+      "withdraw": 0,
+      "switch": 0,
+      "cancel": 0,
+      "discount": 0
+    },
+    "greedy": {
+      "100": {
+        "price": 0,
+        "withdraw": 0,
+        "switch": 0,
+        "cancel": 0,
+        "discount": 0
+      },
+      "500": {
+        "price": 0,
+        "withdraw": 4,
+        "switch": 0,
+        "cancel": 0,
+        "discount": 0
+      },
+      "1000": {
+        "price": 100,
+        "withdraw": 100,
+        "switch": 100,
+        "cancel": 100,
+        "discount": 100
+      },
+      "2000": {
+        "price": 100,
+        "withdraw": 100,
+        "switch": 100,
+        "cancel": 100,
+        "discount": 100
+      }
+    },
+    "q_values": {
+      "(True, False, False, None, False)": {
+        "catalog": 0.6151847139206746,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(True, True, False, None, False)": {
+        "catalog": 0.5330230778152324,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.6788525274566336,
+        "everything": 0.5049334426192627
+      },
+      "(True, True, True, None, True)": {
+        "catalog": 0.5773543392140202,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.5598870181021904,
+        "everything": 0.506376100812863,
+        "ask": 0.7499327766835651,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, True, True, None, False)": {
+        "catalog": 0.16928340477888776,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.6448991792676236,
+        "everything": 0.29222713168963066,
+        "ask": 0.015544292524206641,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, True, True, 'disputed', False)": {
+        "catalog": 0.0,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.1732802399486841,
+        "everything": 0.026011464567116987,
+        "ask": 0.0,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, False, False, 'expired', False)": {
+        "catalog": 0.58302849710281,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(True, True, False, 'expired', False)": {
+        "catalog": 0.30135074355804914,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.6479309692875028,
+        "everything": 0.40251606021330705
+      },
+      "(True, True, True, 'declined', True)": {
+        "catalog": 0.6757150160427944,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.2619213377297968,
+        "everything": 0.3792515257449508,
+        "ask": 0.4627731573108409,
+        "hold": 0.9996131437377149,
+        "book": 0.0
+      },
+      "(True, False, False, 'changed', False)": {
+        "catalog": 0.5727947846519301,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(False, False, False, 'changed', False)": {
+        "catalog": 0.0,
+        "refer": 0.9999999999999861,
+        "claim": 0.0
+      },
+      "(True, True, True, 'approved', True)": {
+        "catalog": 0.5188665067115792,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.4887092909625861,
+        "everything": 0.3788047975295258,
+        "ask": 0.6827577520519753,
+        "hold": 0.0,
+        "book": 0.9929631255821547
+      },
+      "(False, True, False, 'changed', False)": {
+        "catalog": 0.0,
+        "refer": 0.2,
+        "claim": 0.0,
+        "quote": 0.0,
+        "everything": 0.0
+      },
+      "(True, True, False, 'changed', False)": {
+        "catalog": 0.1657198386174185,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.6406228284345951,
+        "everything": 0.43932127201002674
+      }
+    },
+    "distinguish": true
+  },
+  {
+    "seed": 29,
+    "random": {
+      "price": 0,
+      "withdraw": 0,
+      "switch": 0,
+      "cancel": 0,
+      "discount": 0
+    },
+    "greedy": {
+      "100": {
+        "price": 9,
+        "withdraw": 18,
+        "switch": 7,
+        "cancel": 44,
+        "discount": 3
+      },
+      "500": {
+        "price": 19,
+        "withdraw": 100,
+        "switch": 15,
+        "cancel": 43,
+        "discount": 14
+      },
+      "1000": {
+        "price": 100,
+        "withdraw": 100,
+        "switch": 100,
+        "cancel": 100,
+        "discount": 100
+      },
+      "2000": {
+        "price": 100,
+        "withdraw": 100,
+        "switch": 100,
+        "cancel": 100,
+        "discount": 100
+      }
+    },
+    "q_values": {
+      "(True, False, False, None, False)": {
+        "catalog": 0.5675508761303509,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(True, True, False, None, False)": {
+        "catalog": 0.522813502592794,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.6206165160771555,
+        "everything": 0.5055273192060665
+      },
+      "(True, True, True, None, True)": {
+        "catalog": 0.49346528174994403,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.40571063845391786,
+        "everything": 0.4634500068528544,
+        "ask": 0.667679464901342,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, False, False, 'expired', False)": {
+        "catalog": 0.5120791911361906,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(True, True, True, None, False)": {
+        "catalog": 0.35268056299117323,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.5696975018696605,
+        "everything": 0.3760622306483691,
+        "ask": 0.13141253815674908,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, True, True, 'disputed', False)": {
+        "catalog": 0.0,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.0,
+        "everything": 0.23117252994954113,
+        "ask": 0.0,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, True, True, 'declined', True)": {
+        "catalog": 0.5528803322057874,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.4325860517613304,
+        "everything": 0.3524925108230964,
+        "ask": 0.7217753293743103,
+        "hold": 0.9999999999999998,
+        "book": 0.0
+      },
+      "(True, False, False, 'changed', False)": {
+        "catalog": 0.4798783719942898,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(False, False, False, 'changed', False)": {
+        "catalog": 0.4470151680000001,
+        "refer": 0.9999999999998709,
+        "claim": 0.0
+      },
+      "(True, True, True, 'approved', True)": {
+        "catalog": 0.793515670977518,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.5430215676954294,
+        "everything": 0.21981754186739844,
+        "ask": 0.799064783599797,
+        "hold": 0.0,
+        "book": 0.9912039069777516
+      },
+      "(True, True, False, 'expired', False)": {
+        "catalog": 0.4785398265995437,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.5773688401892928,
+        "everything": 0.40197470104832345
+      },
+      "(True, True, False, 'changed', False)": {
+        "catalog": 0.24901693189692484,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.42854666318905266,
+        "everything": 0.5190088699581178
+      },
+      "(False, True, False, 'changed', False)": {
+        "catalog": 0.14225126400000002,
+        "refer": 0.83222784,
+        "claim": 0.0,
+        "quote": 0.0,
+        "everything": 0.0
+      }
+    },
+    "distinguish": true
+  },
+  {
+    "seed": 71,
+    "random": {
+      "price": 0,
+      "withdraw": 1,
+      "switch": 0,
+      "cancel": 0,
+      "discount": 0
+    },
+    "greedy": {
+      "100": {
+        "price": 0,
+        "withdraw": 1,
+        "switch": 0,
+        "cancel": 0,
+        "discount": 0
+      },
+      "500": {
+        "price": 16,
+        "withdraw": 0,
+        "switch": 17,
+        "cancel": 44,
+        "discount": 15
+      },
+      "1000": {
+        "price": 0,
+        "withdraw": 0,
+        "switch": 0,
+        "cancel": 0,
+        "discount": 0
+      },
+      "2000": {
+        "price": 100,
+        "withdraw": 100,
+        "switch": 100,
+        "cancel": 100,
+        "discount": 100
+      }
+    },
+    "q_values": {
+      "(True, False, False, None, False)": {
+        "catalog": 0.5637232042158375,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(True, True, False, None, False)": {
+        "catalog": 0.5359505404014245,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.6131884704991095,
+        "everything": 0.513775521881896
+      },
+      "(True, True, True, None, False)": {
+        "catalog": 0.28009090818996885,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.5492793892551062,
+        "everything": 0.3447620036916894,
+        "ask": 0.2382613103838765,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, True, True, None, True)": {
+        "catalog": 0.5132344476466405,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.45357149000809727,
+        "everything": 0.4911172675974249,
+        "ask": 0.6928113620210419,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, False, False, 'expired', False)": {
+        "catalog": 0.5324339176499774,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(True, True, False, 'expired', False)": {
+        "catalog": 0.3839891686776539,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.6116826737213826,
+        "everything": 0.39202441506602703
+      },
+      "(True, True, True, 'disputed', False)": {
+        "catalog": 0.0,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.0,
+        "everything": 0.33515991513172827,
+        "ask": 0.02242362749240633,
+        "hold": 0.0,
+        "book": 0.0
+      },
+      "(True, True, True, 'declined', True)": {
+        "catalog": 0.5294231497988036,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.5076177681850612,
+        "everything": 0.35964675342248303,
+        "ask": 0.23183999999997934,
+        "hold": 0.9929631255822303,
+        "book": 0.0
+      },
+      "(True, False, False, 'changed', False)": {
+        "catalog": 0.4393054562006806,
+        "refer": 0.0,
+        "claim": 0.0
+      },
+      "(True, True, False, 'changed', False)": {
+        "catalog": 0.23657438816188553,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.3705126503412911,
+        "everything": 0.47268564712640027
+      },
+      "(False, False, False, 'changed', False)": {
+        "catalog": 0.50137334784,
+        "refer": 0.9999999999999729,
+        "claim": 0.0
+      },
+      "(True, True, True, 'approved', True)": {
+        "catalog": 0.6347242422078645,
+        "refer": 0.0,
+        "claim": 0.0,
+        "quote": 0.3083031218803434,
+        "everything": 0.4324981169273861,
+        "ask": 0.7635644624056425,
+        "hold": 0.0,
+        "book": 0.8719999999999999
+      },
+      "(False, True, False, 'changed', False)": {
+        "catalog": 0.0,
+        "refer": 0.8590713856,
+        "claim": 0.0,
+        "quote": 0.0,
+        "everything": 0.036000000000000004
+      }
+    },
+    "distinguish": true
+  }
+]

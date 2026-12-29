@@ -1,0 +1,1251 @@
+{
+  "model": "qwen3-vl:4b-instruct",
+  "rows": [
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 0,
+      "expected": [
+        "oil"
+      ],
+      "predicted": [
+        "oil"
+      ],
+      "match": true,
+      "ms": 5093
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 1,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1022
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 2,
+      "expected": [
+        "wash"
+      ],
+      "predicted": [
+        "wash"
+      ],
+      "match": true,
+      "ms": 964
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 3,
+      "expected": [
+        "wipers"
+      ],
+      "predicted": [
+        "wipers"
+      ],
+      "match": true,
+      "ms": 1202
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 4,
+      "expected": [
+        "detail"
+      ],
+      "predicted": [
+        "detail"
+      ],
+      "match": true,
+      "ms": 897
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 5,
+      "expected": [
+        "filter"
+      ],
+      "predicted": [
+        "filter"
+      ],
+      "match": true,
+      "ms": 877
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 6,
+      "expected": [
+        "oil",
+        "scan"
+      ],
+      "predicted": [
+        "oil",
+        "scan"
+      ],
+      "match": true,
+      "ms": 1261
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 7,
+      "expected": [
+        "filter",
+        "wash"
+      ],
+      "predicted": [
+        "filter",
+        "wash"
+      ],
+      "match": true,
+      "ms": 1198
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 8,
+      "expected": [
+        "detail",
+        "wipers"
+      ],
+      "predicted": [
+        "detail",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 1670
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 9,
+      "expected": [
+        "filter",
+        "scan"
+      ],
+      "predicted": [
+        "filter",
+        "scan"
+      ],
+      "match": true,
+      "ms": 1234
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 10,
+      "expected": [
+        "wash",
+        "wipers"
+      ],
+      "predicted": [
+        "wash",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 1288
+    },
+    {
+      "dataset": "probe",
+      "group": "paraphrase",
+      "index": 11,
+      "expected": [
+        "detail",
+        "oil"
+      ],
+      "predicted": [
+        "detail",
+        "oil"
+      ],
+      "match": true,
+      "ms": 1345
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 0,
+      "expected": [
+        "wash"
+      ],
+      "predicted": [
+        "wash"
+      ],
+      "match": true,
+      "ms": 860
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 1,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1572
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 2,
+      "expected": [
+        "wipers"
+      ],
+      "predicted": [
+        "wipers"
+      ],
+      "match": true,
+      "ms": 1600
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 3,
+      "expected": [
+        "oil",
+        "scan"
+      ],
+      "predicted": [
+        "oil",
+        "scan"
+      ],
+      "match": true,
+      "ms": 1560
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 4,
+      "expected": [
+        "detail"
+      ],
+      "predicted": [
+        "detail"
+      ],
+      "match": true,
+      "ms": 1335
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 5,
+      "expected": [
+        "wash"
+      ],
+      "predicted": [
+        "wash"
+      ],
+      "match": true,
+      "ms": 1589
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 6,
+      "expected": [
+        "filter"
+      ],
+      "predicted": [
+        "filter"
+      ],
+      "match": true,
+      "ms": 1480
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 7,
+      "expected": [
+        "filter",
+        "oil"
+      ],
+      "predicted": [
+        "filter",
+        "oil"
+      ],
+      "match": true,
+      "ms": 1735
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 8,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1499
+    },
+    {
+      "dataset": "probe",
+      "group": "correction",
+      "index": 9,
+      "expected": [
+        "detail",
+        "wipers"
+      ],
+      "predicted": [
+        "detail",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 1668
+    },
+    {
+      "dataset": "probe",
+      "group": "multilingual",
+      "index": 0,
+      "expected": [
+        "oil"
+      ],
+      "predicted": [
+        "oil"
+      ],
+      "match": true,
+      "ms": 1379
+    },
+    {
+      "dataset": "probe",
+      "group": "multilingual",
+      "index": 1,
+      "expected": [
+        "filter",
+        "wipers"
+      ],
+      "predicted": [
+        "filter",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 1753
+    },
+    {
+      "dataset": "probe",
+      "group": "multilingual",
+      "index": 2,
+      "expected": [
+        "detail"
+      ],
+      "predicted": [
+        "detail"
+      ],
+      "match": true,
+      "ms": 1969
+    },
+    {
+      "dataset": "probe",
+      "group": "multilingual",
+      "index": 3,
+      "expected": [
+        "scan",
+        "wash"
+      ],
+      "predicted": [
+        "scan",
+        "wash"
+      ],
+      "match": true,
+      "ms": 2216
+    },
+    {
+      "dataset": "probe",
+      "group": "multilingual",
+      "index": 4,
+      "expected": [
+        "filter"
+      ],
+      "predicted": [
+        "filter"
+      ],
+      "match": true,
+      "ms": 1693
+    },
+    {
+      "dataset": "probe",
+      "group": "multilingual",
+      "index": 5,
+      "expected": [
+        "wash",
+        "wipers"
+      ],
+      "predicted": [
+        "wash",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 2440
+    },
+    {
+      "dataset": "probe",
+      "group": "multilingual",
+      "index": 6,
+      "expected": [
+        "filter",
+        "oil"
+      ],
+      "predicted": [
+        "filter",
+        "oil"
+      ],
+      "match": true,
+      "ms": 2093
+    },
+    {
+      "dataset": "probe",
+      "group": "multilingual",
+      "index": 7,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1815
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 0,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1633
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 1,
+      "expected": [],
+      "predicted": [
+        "oil"
+      ],
+      "match": false,
+      "ms": 1873
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 2,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1710
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 3,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1469
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 4,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1603
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 5,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1236
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 6,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1381
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 7,
+      "expected": [],
+      "predicted": [
+        "detail",
+        "filter",
+        "oil",
+        "scan",
+        "wash",
+        "wipers"
+      ],
+      "match": false,
+      "ms": 2459
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 8,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1418
+    },
+    {
+      "dataset": "probe",
+      "group": "abstain",
+      "index": 9,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 2171
+    },
+    {
+      "dataset": "holdout",
+      "group": "plain",
+      "index": 0,
+      "expected": [
+        "detail"
+      ],
+      "predicted": [
+        "detail"
+      ],
+      "match": true,
+      "ms": 1436
+    },
+    {
+      "dataset": "holdout",
+      "group": "plain",
+      "index": 1,
+      "expected": [
+        "scan",
+        "wipers"
+      ],
+      "predicted": [
+        "scan",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 1903
+    },
+    {
+      "dataset": "holdout",
+      "group": "plain",
+      "index": 2,
+      "expected": [
+        "wash"
+      ],
+      "predicted": [
+        "wash"
+      ],
+      "match": true,
+      "ms": 1392
+    },
+    {
+      "dataset": "holdout",
+      "group": "plain",
+      "index": 3,
+      "expected": [
+        "filter",
+        "oil"
+      ],
+      "predicted": [
+        "filter",
+        "oil"
+      ],
+      "match": true,
+      "ms": 1788
+    },
+    {
+      "dataset": "holdout",
+      "group": "plain",
+      "index": 4,
+      "expected": [
+        "detail",
+        "wash"
+      ],
+      "predicted": [
+        "detail",
+        "wash"
+      ],
+      "match": true,
+      "ms": 1910
+    },
+    {
+      "dataset": "holdout",
+      "group": "plain",
+      "index": 5,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1677
+    },
+    {
+      "dataset": "holdout",
+      "group": "plain",
+      "index": 6,
+      "expected": [
+        "oil",
+        "wash",
+        "wipers"
+      ],
+      "predicted": [
+        "oil",
+        "wash",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 2155
+    },
+    {
+      "dataset": "holdout",
+      "group": "plain",
+      "index": 7,
+      "expected": [
+        "filter"
+      ],
+      "predicted": [
+        "filter"
+      ],
+      "match": true,
+      "ms": 2143
+    },
+    {
+      "dataset": "holdout",
+      "group": "amendment",
+      "index": 0,
+      "expected": [
+        "detail"
+      ],
+      "predicted": [
+        "detail"
+      ],
+      "match": true,
+      "ms": 2046
+    },
+    {
+      "dataset": "holdout",
+      "group": "amendment",
+      "index": 1,
+      "expected": [
+        "wipers"
+      ],
+      "predicted": [
+        "scan",
+        "wipers"
+      ],
+      "match": false,
+      "ms": 1710
+    },
+    {
+      "dataset": "holdout",
+      "group": "amendment",
+      "index": 2,
+      "expected": [
+        "oil"
+      ],
+      "predicted": [
+        "filter",
+        "oil"
+      ],
+      "match": false,
+      "ms": 2708
+    },
+    {
+      "dataset": "holdout",
+      "group": "amendment",
+      "index": 3,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1523
+    },
+    {
+      "dataset": "holdout",
+      "group": "amendment",
+      "index": 4,
+      "expected": [
+        "filter",
+        "wipers"
+      ],
+      "predicted": [
+        "filter",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 2020
+    },
+    {
+      "dataset": "holdout",
+      "group": "amendment",
+      "index": 5,
+      "expected": [
+        "wash"
+      ],
+      "predicted": [
+        "wash"
+      ],
+      "match": true,
+      "ms": 2068
+    },
+    {
+      "dataset": "holdout",
+      "group": "amendment",
+      "index": 6,
+      "expected": [
+        "filter"
+      ],
+      "predicted": [
+        "filter",
+        "oil",
+        "wipers"
+      ],
+      "match": false,
+      "ms": 2024
+    },
+    {
+      "dataset": "holdout",
+      "group": "amendment",
+      "index": 7,
+      "expected": [
+        "scan",
+        "wash"
+      ],
+      "predicted": [
+        "scan",
+        "wash"
+      ],
+      "match": true,
+      "ms": 1812
+    },
+    {
+      "dataset": "holdout",
+      "group": "other_languages",
+      "index": 0,
+      "expected": [
+        "filter",
+        "scan"
+      ],
+      "predicted": [
+        "filter",
+        "scan"
+      ],
+      "match": true,
+      "ms": 1836
+    },
+    {
+      "dataset": "holdout",
+      "group": "other_languages",
+      "index": 1,
+      "expected": [
+        "wipers"
+      ],
+      "predicted": [
+        "wipers"
+      ],
+      "match": true,
+      "ms": 1763
+    },
+    {
+      "dataset": "holdout",
+      "group": "other_languages",
+      "index": 2,
+      "expected": [
+        "detail",
+        "oil"
+      ],
+      "predicted": [
+        "detail",
+        "oil"
+      ],
+      "match": true,
+      "ms": 1959
+    },
+    {
+      "dataset": "holdout",
+      "group": "other_languages",
+      "index": 3,
+      "expected": [
+        "wash"
+      ],
+      "predicted": [
+        "wash"
+      ],
+      "match": true,
+      "ms": 1702
+    },
+    {
+      "dataset": "holdout",
+      "group": "other_languages",
+      "index": 4,
+      "expected": [
+        "detail",
+        "filter"
+      ],
+      "predicted": [
+        "detail",
+        "filter"
+      ],
+      "match": true,
+      "ms": 2073
+    },
+    {
+      "dataset": "holdout",
+      "group": "other_languages",
+      "index": 5,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1696
+    },
+    {
+      "dataset": "holdout",
+      "group": "other_languages",
+      "index": 6,
+      "expected": [
+        "wash",
+        "wipers"
+      ],
+      "predicted": [
+        "wash",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 2562
+    },
+    {
+      "dataset": "holdout",
+      "group": "other_languages",
+      "index": 7,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1770
+    },
+    {
+      "dataset": "holdout",
+      "group": "no_order",
+      "index": 0,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1607
+    },
+    {
+      "dataset": "holdout",
+      "group": "no_order",
+      "index": 1,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1592
+    },
+    {
+      "dataset": "holdout",
+      "group": "no_order",
+      "index": 2,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1539
+    },
+    {
+      "dataset": "holdout",
+      "group": "no_order",
+      "index": 3,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 2268
+    },
+    {
+      "dataset": "holdout",
+      "group": "no_order",
+      "index": 4,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1450
+    },
+    {
+      "dataset": "holdout",
+      "group": "no_order",
+      "index": 5,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 2079
+    },
+    {
+      "dataset": "holdout",
+      "group": "no_order",
+      "index": 6,
+      "expected": [],
+      "predicted": [
+        "detail",
+        "filter",
+        "oil",
+        "scan",
+        "wash",
+        "wipers"
+      ],
+      "match": false,
+      "ms": 2512
+    },
+    {
+      "dataset": "holdout",
+      "group": "no_order",
+      "index": 7,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1457
+    },
+    {
+      "dataset": "blind",
+      "group": "simple",
+      "index": 0,
+      "expected": [
+        "filter",
+        "wash"
+      ],
+      "predicted": [
+        "filter",
+        "wash"
+      ],
+      "match": true,
+      "ms": 1679
+    },
+    {
+      "dataset": "blind",
+      "group": "simple",
+      "index": 1,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 1407
+    },
+    {
+      "dataset": "blind",
+      "group": "simple",
+      "index": 2,
+      "expected": [
+        "detail"
+      ],
+      "predicted": [
+        "detail"
+      ],
+      "match": true,
+      "ms": 1524
+    },
+    {
+      "dataset": "blind",
+      "group": "simple",
+      "index": 3,
+      "expected": [
+        "wipers"
+      ],
+      "predicted": [
+        "wipers"
+      ],
+      "match": true,
+      "ms": 2416
+    },
+    {
+      "dataset": "blind",
+      "group": "simple",
+      "index": 4,
+      "expected": [
+        "detail",
+        "oil",
+        "wash"
+      ],
+      "predicted": [
+        "detail",
+        "oil",
+        "wash"
+      ],
+      "match": true,
+      "ms": 2238
+    },
+    {
+      "dataset": "blind",
+      "group": "simple",
+      "index": 5,
+      "expected": [
+        "wash"
+      ],
+      "predicted": [
+        "wash"
+      ],
+      "match": true,
+      "ms": 1895
+    },
+    {
+      "dataset": "blind",
+      "group": "changes",
+      "index": 0,
+      "expected": [
+        "detail",
+        "scan"
+      ],
+      "predicted": [
+        "detail",
+        "scan"
+      ],
+      "match": true,
+      "ms": 2034
+    },
+    {
+      "dataset": "blind",
+      "group": "changes",
+      "index": 1,
+      "expected": [
+        "oil"
+      ],
+      "predicted": [
+        "oil"
+      ],
+      "match": true,
+      "ms": 1583
+    },
+    {
+      "dataset": "blind",
+      "group": "changes",
+      "index": 2,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan",
+        "wash"
+      ],
+      "match": false,
+      "ms": 2088
+    },
+    {
+      "dataset": "blind",
+      "group": "changes",
+      "index": 3,
+      "expected": [
+        "filter"
+      ],
+      "predicted": [
+        "filter"
+      ],
+      "match": true,
+      "ms": 2193
+    },
+    {
+      "dataset": "blind",
+      "group": "changes",
+      "index": 4,
+      "expected": [
+        "oil"
+      ],
+      "predicted": [
+        "oil"
+      ],
+      "match": true,
+      "ms": 1830
+    },
+    {
+      "dataset": "blind",
+      "group": "changes",
+      "index": 5,
+      "expected": [
+        "oil",
+        "wipers"
+      ],
+      "predicted": [
+        "oil",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 2318
+    },
+    {
+      "dataset": "blind",
+      "group": "languages",
+      "index": 0,
+      "expected": [
+        "scan"
+      ],
+      "predicted": [
+        "scan"
+      ],
+      "match": true,
+      "ms": 2069
+    },
+    {
+      "dataset": "blind",
+      "group": "languages",
+      "index": 1,
+      "expected": [
+        "oil",
+        "wash"
+      ],
+      "predicted": [
+        "oil",
+        "wash"
+      ],
+      "match": true,
+      "ms": 3016
+    },
+    {
+      "dataset": "blind",
+      "group": "languages",
+      "index": 2,
+      "expected": [
+        "filter",
+        "oil"
+      ],
+      "predicted": [
+        "filter",
+        "oil"
+      ],
+      "match": true,
+      "ms": 2155
+    },
+    {
+      "dataset": "blind",
+      "group": "languages",
+      "index": 3,
+      "expected": [
+        "wash"
+      ],
+      "predicted": [
+        "wash"
+      ],
+      "match": true,
+      "ms": 2100
+    },
+    {
+      "dataset": "blind",
+      "group": "languages",
+      "index": 4,
+      "expected": [
+        "filter",
+        "wipers"
+      ],
+      "predicted": [
+        "filter",
+        "wipers"
+      ],
+      "match": true,
+      "ms": 2446
+    },
+    {
+      "dataset": "blind",
+      "group": "languages",
+      "index": 5,
+      "expected": [
+        "detail"
+      ],
+      "predicted": [
+        "detail"
+      ],
+      "match": true,
+      "ms": 2334
+    },
+    {
+      "dataset": "blind",
+      "group": "abstain",
+      "index": 0,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1832
+    },
+    {
+      "dataset": "blind",
+      "group": "abstain",
+      "index": 1,
+      "expected": [],
+      "predicted": [
+        "filter",
+        "oil",
+        "scan",
+        "wash",
+        "wipers",
+        "wipers"
+      ],
+      "match": false,
+      "ms": 3703
+    },
+    {
+      "dataset": "blind",
+      "group": "abstain",
+      "index": 2,
+      "expected": [],
+      "predicted": [
+        "filter"
+      ],
+      "match": false,
+      "ms": 2419
+    },
+    {
+      "dataset": "blind",
+      "group": "abstain",
+      "index": 3,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 2290
+    },
+    {
+      "dataset": "blind",
+      "group": "abstain",
+      "index": 4,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 2190
+    },
+    {
+      "dataset": "blind",
+      "group": "abstain",
+      "index": 5,
+      "expected": [],
+      "predicted": [],
+      "match": true,
+      "ms": 1709
+    }
+  ]
+}
