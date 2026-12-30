@@ -2,6 +2,12 @@
 
 An agent can send an unwanted quote, correct it and finish with a perfect invoice. BayProof grades what the customer actually saw along the way.
 
+## Choose the evaluator before testing
+
+**External agents** · Paste [strict_replay.py](strict_replay.py) into a Python Code Eval. Supply a JSON array of [tool name, arguments] pairs as output. The test owner controls input and expected. The evaluator contains no learned weights and rejects all solver selectors. Use the same dataset mapping below. Of 49 fixture rows, 8 valid replays pass, 17 invalid replays fail and all 24 internal control selectors fail. Use `python -m unittest test_strict_replay` to reproduce this split.
+
+**Internal demonstration only** · The original bayproof_eval.py accepts an operator-selected policy name to generate actions. A candidate could otherwise submit the word learned in a selector and get the baseline's score without doing any work. The original 15/34 split below applies only to this demonstration.
+
 ## Reproduce the cloud challenge
 
 Use Python 3.12. Run `python verify_cloud.py` in this folder for the 49 parity checks and ten targeted rejection cases. These checks use the Python standard library. Run `python build_cloud.py` in the complete bundle with the dependencies in requirements.txt to regenerate the evaluator from the seed 11 checkpoint, compare it with 25 saved runs and exercise 100 more seeds × 7 conditions × 4 strategies. The seed sweep tests the protocol on generated English requests. It does not measure language accuracy.

@@ -11,6 +11,12 @@ An evaluation environment for repair bookings. A shop wants to check an agent be
 
 ![Recorded evaluations of the four policies on hard orders](overview.png)
 
+## Judge an external agent
+
+Use [the live referee](referee.py) for interactive agents. To score recorded actions in Future AGI, use [strict_replay.py](strict_replay.py) as a Python Code Eval. Map the operator's input and expected columns separately. Only the output column may come from the agent. The [demo harness](CLOUD.md) can launch a built-in solver by name, so it must never accept untrusted output.
+
+Run `python check_strict.py --seed 742931 --count 100` to compare fresh Agent Learning Kit episodes with the strict evaluator. On 700 synthetic orders (seven conditions per seed), the learned policy passed 700, idle and false completion passed zero each. Submitting the solver name with an empty action list also scored zero on all 700. Try a new seed range. These checks cover action selection under a controlled grammar.
+
 ## Run the judge test
 
 Use Python 3.12. The reference rules, replay and manual modes need no API keys or model downloads.
